@@ -1,24 +1,43 @@
-# Student_Database_Application_in_Java
-## A Java application to manage student enrollments and balance.
+# Student Database Application
 
-### This application will do the following:
-    Step 1 - Ask the user how many new students will be added to the database
-    Step 2 - Enter the name and year for each student
-    Step 3 - The student should have a 5-digit unique ID, with the first number being their grade level
-    Step 4 - A student can enroll in the courses like below example:
-     History 101
-     Mathematics 101
-     English 101
-     Chemistry 101
-     Computer Science 101
-    Step 5 - Each course costs $500 to enroll
-    Step 6 - The student should be able to view their balance and pay the tuition
-    Step 7 - To see the status of the student, we should see their name, ID, courses enrolled, and balance
-    
---- 
-## How To Run this Project
-1. Download zip
-2. After Download Extract it.
-3. Right click
-4. Open folder as intellij idea project or Open folder as project eclipse
-5. Than, Open Src and open .java files and Run.
+A simple command-line Java application for enrolling students, tracking courses, and managing tuition payments.
+
+## Features
+
+- Enroll one or more students in a single run.
+- Generate a student ID using the student's class level.
+- Enroll students in courses at **$600 per course**.
+- Prevent blank and duplicate course entries.
+- Display each student's courses and outstanding balance.
+- Accept partial tuition payments while preventing invalid or excessive payments.
+- Search the enrolled students by ID.
+
+## Class levels
+
+| Option | Level |
+| --- | --- |
+| 1 | Matric |
+| 2 | Intermediate |
+| 3 | B.tech |
+| 4 | M.tech |
+
+## Requirements
+
+- Java Development Kit (JDK) 17 or later
+
+## Run from the command line
+
+Open PowerShell in the repository folder, then compile and run:
+
+```powershell
+Set-Location .\Student_Database_Application
+New-Item -ItemType Directory -Force out
+javac -d out src\studentdatabaseapplication\Student.java src\studentdatabaseapplication\StudentDatabaseApp.java
+java -cp out studentdatabaseapplication.StudentDatabaseApp
+```
+
+Follow the prompts to enter student details, add courses, pay tuition, and optionally search by student ID. Press `Q` when prompted for a course to finish course enrollment.
+
+## Run in an IDE
+
+Open the `Student_Database_Application` folder as a Java project in your IDE. Run `studentdatabaseapplication.StudentDatabaseApp` and follow the console prompts.
